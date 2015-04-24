@@ -24,6 +24,8 @@ To install (on Moodle 2):
 4. Configure plugin width, height and language (available codes: BR - Brasilian Portugese, CA - Català,
    DE - Deutsch, ES - Español , FR - Français, GR - Greek, RU - Russian, UK - Ukrainian)
 
+![Filter Settings](http://i48.fastpic.ru/big/2015/0424/50/5321db504b97ea3af44f8eb14c0d4450.png)
+
 Usage
 -----
 The syntax to embed a project:
