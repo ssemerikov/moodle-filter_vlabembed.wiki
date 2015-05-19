@@ -21,10 +21,11 @@ To install (on Moodle 2):
 1. Un-compress the Zip/Gzip archive, and copy the folder renamed 'vlabembed' to your moodle/filter/ directory.
 2. Log in to Moodle as admininstrator, go to Site Administration | Plugins | Filters | Manage Filters.
 3. Choose 'On' or 'Off but available' in the drop-down menu next to 'VlabEmbed'.
-4. Configure plugin width, height and language (available codes: BR - Brasilian Portugese, CA - Català,
-   DE - Deutsch, ES - Español , FR - Français, GR - Greek, RU - Russian, UK - Ukrainian)
+4. Configure plugin width, height, language (available codes: BR - Brasilian Portugese, CA - Català,
+   DE - Deutsch, ES - Español, FR - Français, GR - Greek, RU - Russian, UK - Ukrainian) and autodownload
+   facilities.
 
-![Filter Settings](http://i48.fastpic.ru/big/2015/0424/50/5321db504b97ea3af44f8eb14c0d4450.png)
+![Filter Settings](http://i69.fastpic.ru/big/2015/0519/a1/ed06c2bedb6e5374a577219a39696ba1.png)
 
 Usage
 -----
@@ -41,18 +42,13 @@ Links
 
 Notes
 -----
-* Tested in Moodle 2.8.5.
+* Tested in Moodle 2.9.
 * No javascript, no database access - very simple!
 * Filter syntax is case-sensitive.
 * The plug-in is internationalized in Moodle 2 in Deutsch, Russian, and Ukrainian.
 
 Notices
 -------
-VlabEmbed plugin, Copyright © 2015 2015 Pavlo Nechipurenko, Sergey Semerikov.
+VlabEmbed plugin, Copyright © 2015 Pavlo Nechipurenko, Sergey Semerikov.
 
 * License: <http://www.gnu.org/copyleft/gpl.html> GNU GPL v3 or later.
-
-The Chemistry Collective project Virtual Lab 1.6.4, Copyright (c) 1999-2010 Dave Yaron
-
-* License: <http://chemcollective.org/help/copyright>
-
