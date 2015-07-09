@@ -25,7 +25,7 @@ To install (on Moodle 2):
    DE - Deutsch, ES - Español, FR - Français, GR - Greek, RU - Russian, UK - Ukrainian) and autodownload
    facilities.
 
-![Filter Settings](http://i69.fastpic.ru/big/2015/0519/a1/ed06c2bedb6e5374a577219a39696ba1.png)
+![Filter Settings](http://i69.fastpic.ru/big/2015/0709/73/c3f23eb6134c82b9706f5bb60ba0d873.png)
 
 Usage
 -----
